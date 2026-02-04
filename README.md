@@ -1,5 +1,7 @@
 # Sloppifier
 
+This will be a joke project to make text sound like AI slop.
+
 ## License
 
 SPDX-License-Identifier: AGPL-3.0-or-later
